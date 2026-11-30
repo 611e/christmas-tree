@@ -25,16 +25,16 @@ FOOTER_TEXT = "WISHING YOU A PEACEFUL AND MAGICAL HOLIDAY"
 
 # ② 圣诞树颜色：RGB 格式，每个数字范围为 0~255
 # TREE_COLOR_BOTTOM = 树底部颜色；TREE_COLOR_TOP = 树顶部颜色
-TREE_COLOR_BOTTOM = (55, 165, 155)
-TREE_COLOR_TOP = (165, 235, 255)
+TREE_COLOR_BOTTOM = (40, 140, 210)
+TREE_COLOR_TOP = (185, 235, 255)
 TREE_COLOR_VARIATION = 10  # 颜色随机变化幅度
 
 # ③ 彩灯颜色
 LIGHT_COLORS = [
-    (255, 205, 115),   # 金色
-    (255, 105, 135),   # 粉红
-    (115, 220, 255),   # 冰蓝
-    (255, 245, 215),   # 暖白
+    (180, 230, 255),  # 浅冰蓝
+    (120, 210, 255),  # 冷蓝
+    (220, 245, 255),  # 近白蓝
+    (255, 255, 255),  # 白色
 ]
 
 # ④ 树顶爱心颜色
